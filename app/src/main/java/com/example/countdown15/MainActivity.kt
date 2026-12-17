@@ -533,14 +533,14 @@ class MainActivity : AppCompatActivity() {
         btnStart.elevation = btnElevation
         btnStop.elevation = btnElevation
 
-        // 深色下播放/停止图标统一成小米的蓝，浅色保持蓝/红区分
+        // 深浅主题统一配色：开始为蓝色、停止为红色
         val playIcon = btnStart.getChildAt(0) as? ImageView
         val stopIcon = btnStop.getChildAt(0) as? ImageView
         if (dark) {
             playIcon?.setColorFilter(Color.parseColor("#2679F9"))
-            stopIcon?.setColorFilter(Color.parseColor("#2679F9"))
+            stopIcon?.setColorFilter(Color.parseColor("#F2524B"))
         } else {
-            playIcon?.setColorFilter(Color.parseColor("#2196F3"))
+            playIcon?.setColorFilter(Color.parseColor("#3481FF"))
             stopIcon?.setColorFilter(Color.parseColor("#F44336"))
         }
 
