@@ -11,8 +11,8 @@ android {
         applicationId = "com.example.countdown15"
         minSdk = 24
         targetSdk = 34
-        versionCode = 115
-        versionName = "0.0.115"
+        versionCode = 116
+        versionName = "0.0.116"
     }
 
     signingConfigs {

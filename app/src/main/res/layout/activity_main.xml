@@ -4,12 +4,16 @@
     android:id="@+id/rootLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F7F7F7">
+    android:background="#F7F7F7"
+    android:clipChildren="false"
+    android:clipToPadding="false">
 
     <FrameLayout
         android:id="@+id/countdownLayout"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:clipToPadding="false"
         android:visibility="gone">
 
         <com.example.countdown15.RingTimerView
@@ -24,6 +28,9 @@
             android:layout_gravity="center"
             android:gravity="center_vertical"
             android:orientation="horizontal"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="点击重新开始倒计时"
             android:clipChildren="false"
             android:clipToPadding="false">
 
@@ -32,6 +39,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:includeFontPadding="false"
+                android:text="00"
                 android:textColor="#000000"
                 android:textSize="56sp" />
 
@@ -49,6 +57,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:includeFontPadding="false"
+                android:text="00"
                 android:textColor="#000000"
                 android:textSize="56sp" />
 
@@ -66,6 +75,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:includeFontPadding="false"
+                android:text="15"
                 android:textColor="#000000"
                 android:textSize="56sp" />
         </LinearLayout>
@@ -202,6 +212,7 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:background="#66000000"
+        android:elevation="8dp"
         android:visibility="gone"
         android:clickable="true"
         android:focusable="true" />

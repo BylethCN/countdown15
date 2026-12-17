@@ -4,24 +4,31 @@
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     android:orientation="vertical"
-    android:paddingVertical="8dp"
-    android:paddingHorizontal="20dp"
-    android:minWidth="140dp">
+    android:paddingVertical="6dp"
+    android:minWidth="148dp">
 
     <TextView
         android:id="@+id/popupToggleTheme"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:paddingHorizontal="20dp"
         android:paddingVertical="14dp"
         android:text="切换主题"
-        android:textSize="16sp" />
+        android:textSize="16sp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?android:attr/selectableItemBackground" />
 
     <TextView
         android:id="@+id/popupAbout"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:paddingHorizontal="20dp"
         android:paddingVertical="14dp"
         android:text="关于"
-        android:textSize="16sp" />
+        android:textSize="16sp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?android:attr/selectableItemBackground" />
 
 </LinearLayout>
